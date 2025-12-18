@@ -1,12 +1,12 @@
+Project is now officially deployed. 
+Link: https://real-mask-app-frontend.onrender.com/
+
 Create a new folder on your machine. Open the folder in vscode. Then write the following:
   - git init
   - git clone https://github.khoury.northeastern.edu/mmirza/real-mask-app.git
 
 Install docker and docker desktop to be able to run the project
 
-Add a .env file in the frontend folder with the following variables:
-VITE_SUPABASE_URL=https://wkqjbjaxkrwlixolczta.supabase.co
-VITE_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndrcWpiamF4a3J3bGl4b2xjenRhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjA3NjkyOTgsImV4cCI6MjA3NjM0NTI5OH0.KIU33ui_JjhUCo6FV0-dMFMYtkGuupterhjOBFqRRHA
 
 To run the project make sure you are at the root of the project that has the file docker-compose.yml.
   - docker-compose up --build (builds the containers from scratch and runs project)
