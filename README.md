@@ -37,14 +37,3 @@ To pull changes into local main (try to keep your main always updated with the r
 To pull changes into your local branch (this will delete your work, make sure to always push before stopping work):
   - git fetch origin
   - git rebase origin/main
-
-Gmail Account Credentials:
-email: real.mask.NU@gmail.com 
-password: RealMaskNU$2025
-
-Brevo API KEY: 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
-SMTP Server: smtp-relay.brevo.com
-Port: 587
-Login: 9a90d4001@smtp-brevo.com
-
-SMTP Key: xsmtpsib-4eed3ea0db552cf301ab8d0ef711035445f766ec10142ca4ea7c524e6a202d7f-tyPI5w3iRK2o7Elw
